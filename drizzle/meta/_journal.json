@@ -15,6 +15,13 @@
       "when": 1784564821872,
       "tag": "0001_tense_red_shift",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1785167893055,
+      "tag": "0002_yielding_nitro",
+      "breakpoints": true
     }
   ]
 }
